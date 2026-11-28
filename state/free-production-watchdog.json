@@ -23,7 +23,7 @@
     "candidate_identity_consistent": false,
     "caption_candidate_match": true,
     "caption_health_green": true,
-    "dependency_security_clean": true,
+    "dependency_security_clean": false,
     "deployment_contract_green": true,
     "factual_compliance_green": true,
     "florence_green": true,
@@ -41,12 +41,12 @@
     "publication_owner_gate_off": true,
     "publication_receipt_off": true,
     "publication_separation_off": true,
-    "python_dependency_security_clean": true,
+    "python_dependency_security_clean": false,
     "receipt_green": true,
     "reference_frames_present": true,
     "review_server_smoke_candidate_match": true,
     "review_server_smoke_green": true,
-    "runtime_integrity_manifest": true,
+    "runtime_integrity_manifest": false,
     "runtime_locks_present": true,
     "sbom_valid": true,
     "sync_retention_green": true,
@@ -58,32 +58,29 @@
   },
   "dependency_audit_evidence": {
     "npm": {
-      "hosted_identity": {
-        "artifact_id": 15234428424,
-        "github_artifact_digest": "sha256:d9944e7650d7045deaf4212a7fea67c783651b1459eb8ca4af68ec3bd2173036",
-        "run_attempt": 1,
-        "run_id": 46074907080,
-        "source_sha": "190cac82ada37b5d91c3e627792359fb7e147558"
-      },
-      "status": "PASS"
+      "hosted_identity": null,
+      "status": "ERROR"
     },
     "python": {
-      "hosted_identity": {
-        "artifact_id": 15234158597,
-        "github_artifact_digest": "sha256:f020b9e9433be4864274f67499acdf486243699cec1cfe2b0873b62da846b456",
-        "run_attempt": 1,
-        "run_id": 46074902552,
-        "source_sha": "190cac82ada37b5d91c3e627792359fb7e147558"
-      },
-      "status": "PASS"
+      "hosted_identity": null,
+      "status": "ERROR"
     }
   },
   "failed_checks": [
+    "runtime_integrity_manifest",
+    "dependency_security_clean",
+    "python_dependency_security_clean",
     "live_deployment_green",
     "candidate_identity_consistent",
     "candidate_converged"
   ],
-  "integrity_failures": [],
+  "integrity_failures": [
+    {
+      "actual": "0562876d7ddc0abcba997fa1c5f1ddb59fdd41869aa10cbd1fdcfa5dab74c9c5",
+      "expected": "ce623dcc769d0bc7cce8baefa2832eb9e5d2816e843d7b59369554eeb85abeb4",
+      "path": "public-review/episode1-v10-free.vtt"
+    }
+  ],
   "production_ready": false,
   "publication_enabled": false,
   "repair_action": "reconcile_or_refresh_live_deployment",
