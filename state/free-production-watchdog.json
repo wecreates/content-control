@@ -23,7 +23,7 @@
     "candidate_identity_consistent": false,
     "caption_candidate_match": true,
     "caption_health_green": true,
-    "dependency_security_clean": false,
+    "dependency_security_clean": true,
     "deployment_contract_green": true,
     "factual_compliance_green": true,
     "florence_green": true,
@@ -41,7 +41,7 @@
     "publication_owner_gate_off": true,
     "publication_receipt_off": true,
     "publication_separation_off": true,
-    "python_dependency_security_clean": false,
+    "python_dependency_security_clean": true,
     "receipt_green": true,
     "reference_frames_present": true,
     "review_server_smoke_candidate_match": true,
@@ -58,17 +58,27 @@
   },
   "dependency_audit_evidence": {
     "npm": {
-      "hosted_identity": null,
-      "status": "ERROR"
+      "hosted_identity": {
+        "artifact_id": 15281371146,
+        "github_artifact_digest": "sha256:b328dc5dc1c3be9eca05e9e84ce90c0e975d1c5b6841e54fefaf30f00c7e5c44",
+        "run_attempt": 1,
+        "run_id": 46189887996,
+        "source_sha": "e16db259238572b9e7aa8fa88a670fe119c47a57"
+      },
+      "status": "PASS"
     },
     "python": {
-      "hosted_identity": null,
-      "status": "ERROR"
+      "hosted_identity": {
+        "artifact_id": 15280703153,
+        "github_artifact_digest": "sha256:4d1b2ccdd97e15068d3bf0050998f7ee487837f8e1fca3eda42e8b41c9b0b51e",
+        "run_attempt": 1,
+        "run_id": 46189884572,
+        "source_sha": "e16db259238572b9e7aa8fa88a670fe119c47a57"
+      },
+      "status": "PASS"
     }
   },
   "failed_checks": [
-    "dependency_security_clean",
-    "python_dependency_security_clean",
     "live_deployment_green",
     "candidate_identity_consistent",
     "candidate_converged"
