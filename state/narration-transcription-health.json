@@ -1,5 +1,5 @@
 {
-  "actual_transcript": "Dave's card charged him six hundred ninety five dollars again. Chad points to a twenty dollar credit after an eighty dollar purchase, but the math is simple. Eighty minus twenty is sixty. Points, Monk counts only benefits Dave would have bought anyway. Then he compares that real value with the annual fee. If the value is higher, the card may make sense. If the fee is higher, rethink it. Ignore the flex and keep the math.",
+  "actual_transcript": "Dave's card charged him six hundred ninety five dollars again. Chad points to a twenty dollar credit after an eighty dollar purchase. But the math is simple. Eighty minus twenty is sixty. Points, Monk counts only benefits Dave would have bought anyway. Then he compares that real value with the annual fee. If the value is higher, the card may make sense. If the fee is higher, rethink it. Ignore the flex and keep the math.",
   "audio_sha256": "77ae2168527509c49a02ab08d9e54f8c04fd5774309bba82e8eefa88974074fb",
   "checks": {
     "content_token_recall_ok": true,
@@ -29,23 +29,23 @@
       "text": "Dave's card charged him six hundred ninety five dollars again."
     },
     {
-      "end": 7.1,
-      "start": 3.8,
-      "text": "Chad points to a twenty dollar credit after an eighty dollar purchase,"
+      "end": 7.12,
+      "start": 3.76,
+      "text": "Chad points to a twenty dollar credit after an eighty dollar purchase."
     },
     {
-      "end": 8.92,
-      "start": 7.9,
-      "text": "but the math is simple."
+      "end": 8.9,
+      "start": 8.1,
+      "text": "But the math is simple."
     },
     {
-      "end": 10.88,
-      "start": 9.5,
+      "end": 10.9,
+      "start": 9.54,
       "text": "Eighty minus twenty is sixty."
     },
     {
-      "end": 14.4,
-      "start": 11.64,
+      "end": 14.38,
+      "start": 12.02,
       "text": "Points, Monk counts only benefits Dave would have bought anyway."
     },
     {
@@ -55,17 +55,17 @@
     },
     {
       "end": 20.32,
-      "start": 18.04,
+      "start": 17.98,
       "text": "If the value is higher, the card may make sense."
     },
     {
-      "end": 23.28,
-      "start": 21.22,
+      "end": 23.3,
+      "start": 21.24,
       "text": "If the fee is higher, rethink it."
     },
     {
       "end": 25.66,
-      "start": 24.18,
+      "start": 24.2,
       "text": "Ignore the flex and keep the math."
     }
   ],
@@ -153,457 +153,457 @@
   "words": [
     {
       "end": 0.3,
-      "probability": 0.9725813865661621,
+      "probability": 0.9805788695812225,
       "start": 0.0,
       "word": " Dave's"
     },
     {
-      "end": 0.52,
-      "probability": 0.9738136529922485,
+      "end": 0.5,
+      "probability": 0.9790394902229309,
       "start": 0.3,
       "word": " card"
     },
     {
       "end": 0.76,
-      "probability": 0.9689860343933105,
-      "start": 0.52,
+      "probability": 0.971671462059021,
+      "start": 0.5,
       "word": " charged"
     },
     {
-      "end": 1.1,
-      "probability": 0.9966272115707397,
+      "end": 1.12,
+      "probability": 0.997837483882904,
       "start": 0.76,
       "word": " him"
     },
     {
-      "end": 1.34,
-      "probability": 0.02001006156206131,
-      "start": 1.1,
+      "end": 1.32,
+      "probability": 0.015051080845296383,
+      "start": 1.12,
       "word": " six"
     },
     {
       "end": 1.64,
-      "probability": 0.9932901859283447,
-      "start": 1.34,
+      "probability": 0.9930171966552734,
+      "start": 1.32,
       "word": " hundred"
     },
     {
-      "end": 1.84,
-      "probability": 0.9316058158874512,
+      "end": 1.86,
+      "probability": 0.9336788654327393,
       "start": 1.64,
       "word": " ninety"
     },
     {
       "end": 2.2,
-      "probability": 0.7422094941139221,
-      "start": 1.84,
+      "probability": 0.7223958969116211,
+      "start": 1.86,
       "word": " five"
     },
     {
       "end": 2.56,
-      "probability": 0.9956517815589905,
+      "probability": 0.9967080354690552,
       "start": 2.2,
       "word": " dollars"
     },
     {
       "end": 2.86,
-      "probability": 0.9881141781806946,
+      "probability": 0.9908413887023926,
       "start": 2.56,
       "word": " again."
     },
     {
       "end": 4.04,
-      "probability": 0.9330117702484131,
-      "start": 3.8,
+      "probability": 0.9559885263442993,
+      "start": 3.76,
       "word": " Chad"
     },
     {
       "end": 4.32,
-      "probability": 0.9801535606384277,
+      "probability": 0.9801402688026428,
       "start": 4.04,
       "word": " points"
     },
     {
       "end": 4.62,
-      "probability": 0.9959126114845276,
+      "probability": 0.9966965913772583,
       "start": 4.32,
       "word": " to"
     },
     {
       "end": 4.7,
-      "probability": 0.9852826595306396,
+      "probability": 0.9874337315559387,
       "start": 4.62,
       "word": " a"
     },
     {
       "end": 4.9,
-      "probability": 0.9550469517707825,
+      "probability": 0.9574418663978577,
       "start": 4.7,
       "word": " twenty"
     },
     {
       "end": 5.28,
-      "probability": 0.9411311745643616,
+      "probability": 0.9458984732627869,
       "start": 4.9,
       "word": " dollar"
     },
     {
       "end": 5.6,
-      "probability": 0.9939978122711182,
+      "probability": 0.9956600069999695,
       "start": 5.28,
       "word": " credit"
     },
     {
-      "end": 6.02,
-      "probability": 0.982830286026001,
+      "end": 6.04,
+      "probability": 0.9837808609008789,
       "start": 5.6,
       "word": " after"
     },
     {
       "end": 6.16,
-      "probability": 0.9893485307693481,
-      "start": 6.02,
+      "probability": 0.9906917214393616,
+      "start": 6.04,
       "word": " an"
     },
     {
-      "end": 6.32,
-      "probability": 0.9235700964927673,
+      "end": 6.34,
+      "probability": 0.9222380518913269,
       "start": 6.16,
       "word": " eighty"
     },
     {
       "end": 6.68,
-      "probability": 0.9574643969535828,
-      "start": 6.32,
+      "probability": 0.9568005204200745,
+      "start": 6.34,
       "word": " dollar"
     },
     {
-      "end": 7.1,
-      "probability": 0.99092698097229,
+      "end": 7.12,
+      "probability": 0.9900158047676086,
       "start": 6.68,
-      "word": " purchase,"
+      "word": " purchase."
     },
     {
       "end": 8.14,
-      "probability": 0.9927622675895691,
-      "start": 7.9,
-      "word": " but"
+      "probability": 0.9694218635559082,
+      "start": 8.1,
+      "word": " But"
     },
     {
       "end": 8.26,
-      "probability": 0.9932858347892761,
+      "probability": 0.9825190305709839,
       "start": 8.14,
       "word": " the"
     },
     {
       "end": 8.4,
-      "probability": 0.983737051486969,
+      "probability": 0.9886259436607361,
       "start": 8.26,
       "word": " math"
     },
     {
       "end": 8.58,
-      "probability": 0.9924934506416321,
+      "probability": 0.9943104982376099,
       "start": 8.4,
       "word": " is"
     },
     {
-      "end": 8.92,
-      "probability": 0.9971407651901245,
+      "end": 8.9,
+      "probability": 0.9980826377868652,
       "start": 8.58,
       "word": " simple."
     },
     {
       "end": 9.74,
-      "probability": 0.7007008343935013,
-      "start": 9.5,
+      "probability": 0.6969078481197357,
+      "start": 9.54,
       "word": " Eighty"
     },
     {
       "end": 10.0,
-      "probability": 0.9763604998588562,
+      "probability": 0.9783110022544861,
       "start": 9.74,
       "word": " minus"
     },
     {
       "end": 10.32,
-      "probability": 0.9323080778121948,
+      "probability": 0.9346603155136108,
       "start": 10.0,
       "word": " twenty"
     },
     {
       "end": 10.58,
-      "probability": 0.9666684865951538,
+      "probability": 0.9759568572044373,
       "start": 10.32,
       "word": " is"
     },
     {
-      "end": 10.88,
-      "probability": 0.9306282997131348,
+      "end": 10.9,
+      "probability": 0.9384536147117615,
       "start": 10.58,
       "word": " sixty."
     },
     {
-      "end": 11.98,
-      "probability": 0.9426608681678772,
-      "start": 11.64,
+      "end": 12.02,
+      "probability": 0.9510006308555603,
+      "start": 12.02,
       "word": " Points,"
     },
     {
       "end": 12.28,
-      "probability": 0.582629919052124,
-      "start": 12.22,
+      "probability": 0.6051046252250671,
+      "start": 12.18,
       "word": " Monk"
     },
     {
-      "end": 12.58,
-      "probability": 0.46650415658950806,
+      "end": 12.56,
+      "probability": 0.5679723620414734,
       "start": 12.28,
       "word": " counts"
     },
     {
       "end": 12.94,
-      "probability": 0.5688081383705139,
-      "start": 12.58,
+      "probability": 0.6078246235847473,
+      "start": 12.56,
       "word": " only"
     },
     {
       "end": 13.26,
-      "probability": 0.9511868357658386,
+      "probability": 0.9386868476867676,
       "start": 12.94,
       "word": " benefits"
     },
     {
-      "end": 13.66,
-      "probability": 0.5836979150772095,
+      "end": 13.68,
+      "probability": 0.5979509353637695,
       "start": 13.26,
       "word": " Dave"
     },
     {
       "end": 13.86,
-      "probability": 0.9779679179191589,
-      "start": 13.66,
+      "probability": 0.9837527275085449,
+      "start": 13.68,
       "word": " would"
     },
     {
       "end": 13.94,
-      "probability": 0.9429596066474915,
+      "probability": 0.9373648166656494,
       "start": 13.86,
       "word": " have"
     },
     {
       "end": 14.1,
-      "probability": 0.9954301118850708,
+      "probability": 0.996736466884613,
       "start": 13.94,
       "word": " bought"
     },
     {
-      "end": 14.4,
-      "probability": 0.8358176946640015,
+      "end": 14.38,
+      "probability": 0.8588875532150269,
       "start": 14.1,
       "word": " anyway."
     },
     {
       "end": 15.32,
-      "probability": 0.9912113547325134,
+      "probability": 0.9914721846580505,
       "start": 15.26,
       "word": " Then"
     },
     {
       "end": 15.44,
-      "probability": 0.9678468108177185,
+      "probability": 0.9684951305389404,
       "start": 15.32,
       "word": " he"
     },
     {
       "end": 15.72,
-      "probability": 0.996161937713623,
+      "probability": 0.9960358738899231,
       "start": 15.44,
       "word": " compares"
     },
     {
       "end": 16.0,
-      "probability": 0.9925569295883179,
+      "probability": 0.9922258853912354,
       "start": 15.72,
       "word": " that"
     },
     {
       "end": 16.18,
-      "probability": 0.9880423545837402,
+      "probability": 0.9885478019714355,
       "start": 16.0,
       "word": " real"
     },
     {
       "end": 16.64,
-      "probability": 0.9984496831893921,
+      "probability": 0.9987531900405884,
       "start": 16.18,
       "word": " value"
     },
     {
       "end": 16.8,
-      "probability": 0.9908566474914551,
+      "probability": 0.9912033081054688,
       "start": 16.64,
       "word": " with"
     },
     {
       "end": 16.92,
-      "probability": 0.9969010353088379,
+      "probability": 0.9977312684059143,
       "start": 16.8,
       "word": " the"
     },
     {
       "end": 17.16,
-      "probability": 0.9916559457778931,
+      "probability": 0.9922059178352356,
       "start": 16.92,
       "word": " annual"
     },
     {
       "end": 17.46,
-      "probability": 0.9727398753166199,
+      "probability": 0.9776405692100525,
       "start": 17.16,
       "word": " fee."
     },
     {
       "end": 18.22,
-      "probability": 0.9929370284080505,
-      "start": 18.04,
+      "probability": 0.9929406642913818,
+      "start": 17.98,
       "word": " If"
     },
     {
       "end": 18.34,
-      "probability": 0.9969504475593567,
+      "probability": 0.9966797828674316,
       "start": 18.22,
       "word": " the"
     },
     {
       "end": 18.6,
-      "probability": 0.9976980090141296,
+      "probability": 0.9982001781463623,
       "start": 18.34,
       "word": " value"
     },
     {
       "end": 18.78,
-      "probability": 0.9851855635643005,
+      "probability": 0.9846587181091309,
       "start": 18.6,
       "word": " is"
     },
     {
       "end": 19.06,
-      "probability": 0.9909151196479797,
+      "probability": 0.9909049868583679,
       "start": 18.78,
       "word": " higher,"
     },
     {
       "end": 19.48,
-      "probability": 0.9910064339637756,
-      "start": 19.36,
+      "probability": 0.992215096950531,
+      "start": 19.42,
       "word": " the"
     },
     {
       "end": 19.66,
-      "probability": 0.9909844398498535,
+      "probability": 0.9923226237297058,
       "start": 19.48,
       "word": " card"
     },
     {
       "end": 19.86,
-      "probability": 0.9647133350372314,
+      "probability": 0.9812443852424622,
       "start": 19.66,
       "word": " may"
     },
     {
       "end": 20.06,
-      "probability": 0.9919290542602539,
+      "probability": 0.9941062927246094,
       "start": 19.86,
       "word": " make"
     },
     {
       "end": 20.32,
-      "probability": 0.9946487545967102,
+      "probability": 0.9951803684234619,
       "start": 20.06,
       "word": " sense."
     },
     {
       "end": 21.46,
-      "probability": 0.9901691675186157,
-      "start": 21.22,
+      "probability": 0.9910603165626526,
+      "start": 21.24,
       "word": " If"
     },
     {
       "end": 21.6,
-      "probability": 0.9939508438110352,
+      "probability": 0.9951163530349731,
       "start": 21.46,
       "word": " the"
     },
     {
       "end": 21.76,
-      "probability": 0.9847843647003174,
+      "probability": 0.9871079325675964,
       "start": 21.6,
       "word": " fee"
     },
     {
       "end": 21.94,
-      "probability": 0.9973605275154114,
+      "probability": 0.997356653213501,
       "start": 21.76,
       "word": " is"
     },
     {
       "end": 22.24,
-      "probability": 0.9929004907608032,
+      "probability": 0.9936336278915405,
       "start": 21.94,
       "word": " higher,"
     },
     {
       "end": 22.9,
-      "probability": 0.9826629161834717,
-      "start": 22.46,
+      "probability": 0.9817928671836853,
+      "start": 22.66,
       "word": " rethink"
     },
     {
-      "end": 23.28,
-      "probability": 0.9898064732551575,
+      "end": 23.3,
+      "probability": 0.9919503927230835,
       "start": 22.9,
       "word": " it."
     },
     {
-      "end": 24.18,
-      "probability": 0.9379969239234924,
-      "start": 24.18,
+      "end": 24.2,
+      "probability": 0.9457825422286987,
+      "start": 24.2,
       "word": " Ignore"
     },
     {
       "end": 24.4,
-      "probability": 0.9905866980552673,
-      "start": 24.18,
+      "probability": 0.9928550124168396,
+      "start": 24.2,
       "word": " the"
     },
     {
       "end": 24.62,
-      "probability": 0.8958139419555664,
+      "probability": 0.8967576026916504,
       "start": 24.4,
       "word": " flex"
     },
     {
       "end": 25.08,
-      "probability": 0.9569504857063293,
+      "probability": 0.957001268863678,
       "start": 24.62,
       "word": " and"
     },
     {
       "end": 25.28,
-      "probability": 0.9952325224876404,
+      "probability": 0.9963790774345398,
       "start": 25.08,
       "word": " keep"
     },
     {
       "end": 25.5,
-      "probability": 0.9948903322219849,
+      "probability": 0.9961148500442505,
       "start": 25.28,
       "word": " the"
     },
     {
       "end": 25.66,
-      "probability": 0.9777417778968811,
+      "probability": 0.9799302816390991,
       "start": 25.5,
       "word": " math."
     }
