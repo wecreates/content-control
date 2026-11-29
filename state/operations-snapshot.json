@@ -11,7 +11,7 @@
     "candidate_identity_consistent": false,
     "caption_candidate_match": true,
     "caption_health_green": true,
-    "dependency_security_clean": true,
+    "dependency_security_clean": false,
     "deployment_contract_green": true,
     "factual_compliance_green": true,
     "florence_green": true,
@@ -29,7 +29,7 @@
     "publication_owner_gate_off": true,
     "publication_receipt_off": true,
     "publication_separation_off": true,
-    "python_dependency_security_clean": true,
+    "python_dependency_security_clean": false,
     "receipt_green": true,
     "reference_frames_present": true,
     "review_server_smoke_candidate_match": true,
@@ -47,37 +47,20 @@
   "component_checks_passed": false,
   "dependency_audit_evidence": {
     "npm": {
-      "hosted_identity": {
-        "artifact_id": 15329107171,
-        "github_artifact_digest": "sha256:4b41a27df2107c4ef748414b7fe6414d667a9286ab73a433d4139e28d7989411",
-        "run_attempt": 1,
-        "run_id": 46308927792,
-        "source_sha": "85090f1dd776704e3828acf990a0dbb6666e6a7c"
-      },
-      "status": "PASS"
+      "hosted_identity": null,
+      "status": "ERROR"
     },
     "python": {
-      "hosted_identity": {
-        "artifact_id": 15329067643,
-        "github_artifact_digest": "sha256:0072340359618bfb264c2939fbb42977c9f72971e67d45c15fb83cb506dc8b0d",
-        "run_attempt": 1,
-        "run_id": 46308923945,
-        "source_sha": "85090f1dd776704e3828acf990a0dbb6666e6a7c"
-      },
-      "status": "PASS"
+      "hosted_identity": null,
+      "status": "ERROR"
     }
   },
-  "dependency_vulnerabilities": {
-    "critical": 0,
-    "high": 0,
-    "info": 0,
-    "low": 0,
-    "moderate": 0,
-    "total": 0
-  },
+  "dependency_vulnerabilities": {},
   "deployment_contract_status": "PASS",
   "factual_compliance_status": "PASS",
   "failed_checks": [
+    "dependency_security_clean",
+    "python_dependency_security_clean",
     "live_deployment_green",
     "candidate_identity_consistent",
     "candidate_converged"
@@ -90,8 +73,8 @@
   "public_health_url": "https://content-control-render-worker.onrender.com/readyz",
   "public_watch_url": "https://content-control-render-worker.onrender.com/watch",
   "publication_enabled": false,
-  "python_dependency_vulnerabilities": 0,
-  "python_security_status": "PASS",
+  "python_dependency_vulnerabilities": null,
+  "python_security_status": "ERROR",
   "remaining_user_gate": "Live integration and current candidate acceptance remain required before any publication approval",
   "review_server_smoke_status": "PASS",
   "rollback_candidate_sha256": "6478b9b1cb9777265e9c2369670282be62be49ddd007729f61c1ade4454e2dab",
