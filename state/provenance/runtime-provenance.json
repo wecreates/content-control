@@ -1,7 +1,7 @@
 {
   "candidate_sha256": "be71199000e09ab67267dcc7d5fcbaf934727fe83b083c2f74e965298af92bc3",
   "caption_candidate_sha256": "be71199000e09ab67267dcc7d5fcbaf934727fe83b083c2f74e965298af92bc3",
-  "caption_file_sha256": "0562876d7ddc0abcba997fa1c5f1ddb59fdd41869aa10cbd1fdcfa5dab74c9c5",
+  "caption_file_sha256": "f5c92add939c2b48f316ccf5109720569f79c7b93a67b04c7d9231cfd0b4bf1c",
   "critical_file_count": 33,
   "critical_integrity_manifest_sha256": "8e2a605398d9fede044c8bf86992166b48de0c2312ae2886f9bdad5efc869642",
   "locks": {
@@ -10,7 +10,7 @@
   },
   "narration_sha256": "77ae2168527509c49a02ab08d9e54f8c04fd5774309bba82e8eefa88974074fb",
   "publication_enabled": false,
-  "qa_receipt_sha256": "eee35f41aeb07f629c968753c3d7987ce3b1227d868658b5b38b86fd29b4627b",
+  "qa_receipt_sha256": "a37a68f659ce37c233ec630cd180f55d3fb72474c6f50c12f04a028ea025f854",
   "review_server_smoke_candidate_sha256": "be71199000e09ab67267dcc7d5fcbaf934727fe83b083c2f74e965298af92bc3",
   "review_server_smoke_sha256": "f69fb70e2590e8684c7362dcc370dc500a47eab74f8ce1b891d09ca77f4b0330",
   "runtime": {
@@ -21,6 +21,6 @@
   },
   "sbom": "state/provenance/npm-sbom.cdx.json",
   "schema_version": 1,
-  "source_commit": "c6d6fde3b7e4c5d61b3c91d51500dbc11bd151a3",
+  "source_commit": "e67fe7d24e610ac54a58dc012f7b4b6dc58d2cc5",
   "zero_credit_runtime": true
 }
