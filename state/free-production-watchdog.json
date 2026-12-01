@@ -23,7 +23,7 @@
     "candidate_identity_consistent": true,
     "caption_candidate_match": true,
     "caption_health_green": true,
-    "dependency_security_clean": false,
+    "dependency_security_clean": true,
     "deployment_contract_green": true,
     "factual_compliance_green": true,
     "florence_green": true,
@@ -41,7 +41,7 @@
     "publication_owner_gate_off": true,
     "publication_receipt_off": true,
     "publication_separation_off": true,
-    "python_dependency_security_clean": false,
+    "python_dependency_security_clean": true,
     "receipt_green": true,
     "reference_frames_present": true,
     "review_server_smoke_candidate_match": true,
@@ -58,23 +58,32 @@
   },
   "dependency_audit_evidence": {
     "npm": {
-      "hosted_identity": null,
-      "status": "ERROR"
+      "hosted_identity": {
+        "artifact_id": 15451527689,
+        "github_artifact_digest": "sha256:cfebb72f606e5cb449556a182f609282667bc4b3178342c539500b8e5a778b99",
+        "run_attempt": 1,
+        "run_id": 46574417848,
+        "source_sha": "0b3eaf6556990fe7ba59156bc26ff164fc5174f1"
+      },
+      "status": "PASS"
     },
     "python": {
-      "hosted_identity": null,
-      "status": "ERROR"
+      "hosted_identity": {
+        "artifact_id": 15452446388,
+        "github_artifact_digest": "sha256:32b4f65ae739f988e8236903e1ffbe3279b0cc07c72d78bd026cc623948209aa",
+        "run_attempt": 1,
+        "run_id": 46574411616,
+        "source_sha": "0b3eaf6556990fe7ba59156bc26ff164fc5174f1"
+      },
+      "status": "PASS"
     }
   },
-  "failed_checks": [
-    "dependency_security_clean",
-    "python_dependency_security_clean"
-  ],
+  "failed_checks": [],
   "integrity_failures": [],
   "production_ready": false,
   "publication_enabled": false,
-  "repair_action": "route_smallest_failed_invariant",
+  "repair_action": "none",
   "schema_version": 1,
-  "status": "REPAIR_REQUIRED",
+  "status": "GREEN",
   "status_scope": "Accepted V10 artifact and recorded component checks only"
 }
