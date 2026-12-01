@@ -1,6 +1,6 @@
 {
   "candidate_sha256": "6478b9b1cb9777265e9c2369670282be62be49ddd007729f61c1ade4454e2dab",
-  "caption_sha256": "ce623dcc769d0bc7cce8baefa2832eb9e5d2816e843d7b59369554eeb85abeb4",
+  "caption_sha256": "0562876d7ddc0abcba997fa1c5f1ddb59fdd41869aa10cbd1fdcfa5dab74c9c5",
   "checks": {
     "actual_hash_matches": true,
     "caption_hash_matches": true,
