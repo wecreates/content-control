@@ -29,7 +29,7 @@
     "publication_owner_gate_off": true,
     "publication_receipt_off": true,
     "publication_separation_off": true,
-    "python_dependency_security_clean": true,
+    "python_dependency_security_clean": false,
     "receipt_green": true,
     "reference_frames_present": true,
     "review_server_smoke_candidate_match": true,
@@ -51,21 +51,16 @@
       "status": "ERROR"
     },
     "python": {
-      "hosted_identity": {
-        "artifact_id": 15600261528,
-        "github_artifact_digest": "sha256:4305f292446f8b595e9d7b81de390d24b9fde917e8756f8972a149d01e182e03",
-        "run_attempt": 1,
-        "run_id": 46875715024,
-        "source_sha": "cebe0bfa999f527c6be1a2ee9d55a9e10967c605"
-      },
-      "status": "PASS"
+      "hosted_identity": null,
+      "status": "ERROR"
     }
   },
   "dependency_vulnerabilities": {},
   "deployment_contract_status": "PASS",
   "factual_compliance_status": "PASS",
   "failed_checks": [
-    "dependency_security_clean"
+    "dependency_security_clean",
+    "python_dependency_security_clean"
   ],
   "live_deployment_status": "PASS",
   "machine_system_complete": false,
@@ -75,8 +70,8 @@
   "public_health_url": "https://content-control-render-worker.onrender.com/readyz",
   "public_watch_url": "https://content-control-render-worker.onrender.com/watch",
   "publication_enabled": false,
-  "python_dependency_vulnerabilities": 0,
-  "python_security_status": "PASS",
+  "python_dependency_vulnerabilities": null,
+  "python_security_status": "ERROR",
   "remaining_user_gate": "Live integration and current candidate acceptance remain required before any publication approval",
   "review_server_smoke_status": "PASS",
   "rollback_candidate_sha256": "6478b9b1cb9777265e9c2369670282be62be49ddd007729f61c1ade4454e2dab",
