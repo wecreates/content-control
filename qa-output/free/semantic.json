@@ -2,16 +2,16 @@
   "analysis_status": "COMPLETE",
   "artistic_acceptance": "UNASSESSED",
   "best_reference_similarity_by_candidate": [
-    0.4491097629070282,
-    0.386096328496933,
-    0.39850157499313354,
-    0.3978077173233032,
-    0.3830251097679138,
-    0.35640427470207214,
-    0.42337071895599365,
-    0.417600154876709,
-    0.4207580089569092,
-    0.43200650811195374
+    0.449109822511673,
+    0.3860960602760315,
+    0.39850175380706787,
+    0.39780765771865845,
+    0.3830251693725586,
+    0.3564046621322632,
+    0.4233710765838623,
+    0.4176000654697418,
+    0.4207582175731659,
+    0.4320065379142761
   ],
   "checks": {
     "florence_completed": true,
@@ -58,62 +58,62 @@
   "frame_matches": [
     {
       "candidate": "cand-000001.jpg",
-      "cosine_similarity": 0.4491097629070282,
+      "cosine_similarity": 0.449109822511673,
       "reference": "ref-08.jpg"
     },
     {
       "candidate": "cand-000002.jpg",
-      "cosine_similarity": 0.386096328496933,
+      "cosine_similarity": 0.3860960602760315,
       "reference": "ref-08.jpg"
     },
     {
       "candidate": "cand-000003.jpg",
-      "cosine_similarity": 0.39850157499313354,
+      "cosine_similarity": 0.39850175380706787,
       "reference": "ref-09.jpg"
     },
     {
       "candidate": "cand-000004.jpg",
-      "cosine_similarity": 0.3978077173233032,
+      "cosine_similarity": 0.39780765771865845,
       "reference": "ref-07.jpg"
     },
     {
       "candidate": "cand-000005.jpg",
-      "cosine_similarity": 0.3830251097679138,
+      "cosine_similarity": 0.3830251693725586,
       "reference": "ref-01.jpg"
     },
     {
       "candidate": "cand-000006.jpg",
-      "cosine_similarity": 0.35640427470207214,
+      "cosine_similarity": 0.3564046621322632,
       "reference": "ref-09.jpg"
     },
     {
       "candidate": "cand-000007.jpg",
-      "cosine_similarity": 0.42337071895599365,
+      "cosine_similarity": 0.4233710765838623,
       "reference": "ref-01.jpg"
     },
     {
       "candidate": "cand-000008.jpg",
-      "cosine_similarity": 0.417600154876709,
+      "cosine_similarity": 0.4176000654697418,
       "reference": "ref-08.jpg"
     },
     {
       "candidate": "cand-000009.jpg",
-      "cosine_similarity": 0.4207580089569092,
+      "cosine_similarity": 0.4207582175731659,
       "reference": "ref-01.jpg"
     },
     {
       "candidate": "cand-000010.jpg",
-      "cosine_similarity": 0.43200650811195374,
+      "cosine_similarity": 0.4320065379142761,
       "reference": "ref-09.jpg"
     }
   ],
-  "global_similarity": 0.6425086855888367,
+  "global_similarity": 0.6425085663795471,
   "limitations": [
     "Embedding similarity is descriptive, not calibrated artistic parity.",
     "Sampled frames do not establish timing, animation quality, or full-video parity.",
     "Captions may omit details or hallucinate; they are not visual approval."
   ],
-  "mean_best_frame_similarity": 0.40646806359291077,
+  "mean_best_frame_similarity": 0.40646809339523315,
   "openclip_model": "ViT-B-32/laion2b_s34b_b79k",
   "openclip_status": "COMPLETE",
   "production_ready": false,
@@ -257,8 +257,8 @@
         "sha256": "6fcdf1b671ec25320e7e1ee6477fe9d03eff9425f268ac2be27a6619b08eb9ef"
       }
     ],
-    "run_id": "49054205180",
-    "source_revision": "b20714c6b4f5cc096760878df8495617c282f6ee"
+    "run_id": "49195079525",
+    "source_revision": "6721f784045e773c4b8a0751f0c18a993e4a6c55"
   },
   "publication_enabled": false,
   "runtime_versions": {
