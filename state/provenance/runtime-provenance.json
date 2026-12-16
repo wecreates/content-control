@@ -10,7 +10,7 @@
   },
   "narration_sha256": "77ae2168527509c49a02ab08d9e54f8c04fd5774309bba82e8eefa88974074fb",
   "publication_enabled": false,
-  "qa_receipt_sha256": "9f2adb42d77542a6010babdacd57a2676b61b62b32ca98cd020b92013d1dbdfc",
+  "qa_receipt_sha256": "e9812d5547e85d35d6eb7b04611075ed716feaeca22eb670d1142f10e4a0625a",
   "review_server_smoke_candidate_sha256": "be71199000e09ab67267dcc7d5fcbaf934727fe83b083c2f74e965298af92bc3",
   "review_server_smoke_sha256": "f69fb70e2590e8684c7362dcc370dc500a47eab74f8ce1b891d09ca77f4b0330",
   "runtime": {
@@ -21,6 +21,6 @@
   },
   "sbom": "state/provenance/npm-sbom.cdx.json",
   "schema_version": 1,
-  "source_commit": "78139347948fcbad61460f75669151cb179c1616",
+  "source_commit": "cf4f345b74a76f644fad2ad7b9382baf43c85f24",
   "zero_credit_runtime": true
 }
