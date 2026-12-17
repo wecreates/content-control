@@ -1,7 +1,7 @@
 {
-  "candidate_sha256": "be71199000e09ab67267dcc7d5fcbaf934727fe83b083c2f74e965298af92bc3",
-  "caption_candidate_sha256": "be71199000e09ab67267dcc7d5fcbaf934727fe83b083c2f74e965298af92bc3",
-  "caption_file_sha256": "0562876d7ddc0abcba997fa1c5f1ddb59fdd41869aa10cbd1fdcfa5dab74c9c5",
+  "candidate_sha256": "6478b9b1cb9777265e9c2369670282be62be49ddd007729f61c1ade4454e2dab",
+  "caption_candidate_sha256": "6478b9b1cb9777265e9c2369670282be62be49ddd007729f61c1ade4454e2dab",
+  "caption_file_sha256": "f5c92add939c2b48f316ccf5109720569f79c7b93a67b04c7d9231cfd0b4bf1c",
   "critical_file_count": 33,
   "critical_integrity_manifest_sha256": "8e2a605398d9fede044c8bf86992166b48de0c2312ae2886f9bdad5efc869642",
   "locks": {
@@ -10,9 +10,9 @@
   },
   "narration_sha256": "77ae2168527509c49a02ab08d9e54f8c04fd5774309bba82e8eefa88974074fb",
   "publication_enabled": false,
-  "qa_receipt_sha256": "e9812d5547e85d35d6eb7b04611075ed716feaeca22eb670d1142f10e4a0625a",
-  "review_server_smoke_candidate_sha256": "be71199000e09ab67267dcc7d5fcbaf934727fe83b083c2f74e965298af92bc3",
-  "review_server_smoke_sha256": "f69fb70e2590e8684c7362dcc370dc500a47eab74f8ce1b891d09ca77f4b0330",
+  "qa_receipt_sha256": "7dc93b2a76f3520e926b55f1a965ec986af0f3db50380b7bbd1bc8c114076c22",
+  "review_server_smoke_candidate_sha256": "6478b9b1cb9777265e9c2369670282be62be49ddd007729f61c1ade4454e2dab",
+  "review_server_smoke_sha256": "178e58c8a964267746d16046f8b491081847dd40cdc765c6c6a0cb0939a0eff0",
   "runtime": {
     "node": "22",
     "python": "3.12",
@@ -21,6 +21,6 @@
   },
   "sbom": "state/provenance/npm-sbom.cdx.json",
   "schema_version": 1,
-  "source_commit": "e4734f9d9f244f00f6811b196711784afd46f5a8",
+  "source_commit": "252615999edd43239c5f3333034506ec555ba455",
   "zero_credit_runtime": true
 }
