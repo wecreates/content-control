@@ -119,7 +119,7 @@
       "media_path": "public-review/episode1-v10-free.mp4",
       "publication_enabled": false,
       "qa_receipt_sha256": "7dc93b2a76f3520e926b55f1a965ec986af0f3db50380b7bbd1bc8c114076c22",
-      "repository_commit": "f8a096adb46080470aef3c1e74454a350fa9b792"
+      "repository_commit": "48f48d5c3ad32254331b8ce9cc887ac75100640b"
     }
   ],
   "max_entries": 20,
