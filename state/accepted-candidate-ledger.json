@@ -1,5 +1,5 @@
 {
-  "current_candidate_sha256": "be71199000e09ab67267dcc7d5fcbaf934727fe83b083c2f74e965298af92bc3",
+  "current_candidate_sha256": "6478b9b1cb9777265e9c2369670282be62be49ddd007729f61c1ade4454e2dab",
   "entries": [
     {
       "accepted": true,
@@ -103,16 +103,6 @@
     },
     {
       "accepted": true,
-      "candidate_sha256": "6478b9b1cb9777265e9c2369670282be62be49ddd007729f61c1ade4454e2dab",
-      "git_blob_sha1": "d42f1d163e925890fb5084ec4f5481463ea0ed0a",
-      "health_sha256": "28a06ba116a78e8994f8ac28710950122993a3f01876e0a6c6ce32beb866cd57",
-      "media_path": "public-review/episode1-v10-free.mp4",
-      "publication_enabled": false,
-      "qa_receipt_sha256": "b68c71a94cc766546eca95c7a45e840475ed048e0119162c30611f75b1518952",
-      "repository_commit": "a6c08211542e3a65fcb170ae57055a04e0fd4532"
-    },
-    {
-      "accepted": true,
       "candidate_sha256": "be71199000e09ab67267dcc7d5fcbaf934727fe83b083c2f74e965298af92bc3",
       "git_blob_sha1": "ac48fd9e3732bbe4a52c13d34bb511785ef3c562",
       "health_sha256": "001e03db4bd060c344770e46ea10aedb89c62b86a7bc04f4011961cf2a369231",
@@ -120,10 +110,20 @@
       "publication_enabled": false,
       "qa_receipt_sha256": "e9812d5547e85d35d6eb7b04611075ed716feaeca22eb670d1142f10e4a0625a",
       "repository_commit": "c8bb8eee18fc00edf6d529f4b88c49e9c0a3e66b"
+    },
+    {
+      "accepted": true,
+      "candidate_sha256": "6478b9b1cb9777265e9c2369670282be62be49ddd007729f61c1ade4454e2dab",
+      "git_blob_sha1": "d42f1d163e925890fb5084ec4f5481463ea0ed0a",
+      "health_sha256": "28a06ba116a78e8994f8ac28710950122993a3f01876e0a6c6ce32beb866cd57",
+      "media_path": "public-review/episode1-v10-free.mp4",
+      "publication_enabled": false,
+      "qa_receipt_sha256": "7dc93b2a76f3520e926b55f1a965ec986af0f3db50380b7bbd1bc8c114076c22",
+      "repository_commit": "f8a096adb46080470aef3c1e74454a350fa9b792"
     }
   ],
   "max_entries": 20,
   "publication_enabled": false,
-  "rollback_candidate_sha256": "6478b9b1cb9777265e9c2369670282be62be49ddd007729f61c1ade4454e2dab",
+  "rollback_candidate_sha256": "be71199000e09ab67267dcc7d5fcbaf934727fe83b083c2f74e965298af92bc3",
   "schema_version": 1
 }
