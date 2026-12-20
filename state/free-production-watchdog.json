@@ -41,7 +41,7 @@
     "publication_owner_gate_off": true,
     "publication_receipt_off": true,
     "publication_separation_off": true,
-    "python_dependency_security_clean": true,
+    "python_dependency_security_clean": false,
     "receipt_green": true,
     "reference_frames_present": true,
     "review_server_smoke_candidate_match": true,
@@ -62,18 +62,13 @@
       "status": "ERROR"
     },
     "python": {
-      "hosted_identity": {
-        "artifact_id": 17324707804,
-        "github_artifact_digest": "sha256:94253995f00a986f22ca11283b3167e2ce843fe1136731ce4cb31279dd7ecfd3",
-        "run_attempt": 1,
-        "run_id": 50526095664,
-        "source_sha": "9c10ad42287fb4a2cc4f8b38248da586b08b42fc"
-      },
-      "status": "PASS"
+      "hosted_identity": null,
+      "status": "ERROR"
     }
   },
   "failed_checks": [
-    "dependency_security_clean"
+    "dependency_security_clean",
+    "python_dependency_security_clean"
   ],
   "integrity_failures": [],
   "production_ready": false,
