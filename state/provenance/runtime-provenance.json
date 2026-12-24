@@ -21,6 +21,6 @@
   },
   "sbom": "state/provenance/npm-sbom.cdx.json",
   "schema_version": 1,
-  "source_commit": "445b3d72c0a8e21a5692e9de101d217f6d6ceeb2",
+  "source_commit": "b4c4396d41fa9e4299d34611d72bb6475c942c10",
   "zero_credit_runtime": true
 }
