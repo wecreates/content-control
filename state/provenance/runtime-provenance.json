@@ -3,7 +3,7 @@
   "caption_candidate_sha256": "6478b9b1cb9777265e9c2369670282be62be49ddd007729f61c1ade4454e2dab",
   "caption_file_sha256": "2631fa472324c26d55f60feb6a7b96461ebdfc4391a679ec2d42624a89165f2a",
   "critical_file_count": 33,
-  "critical_integrity_manifest_sha256": "fe15e79db77c7c1597546af53728426ecbdbe8bcb2412b4a9cf1ab5550b6a4c0",
+  "critical_integrity_manifest_sha256": "ccc5d53bf4db8bcbf9f1abb2f8dce490260b5082ac7a6cd1e83408dce4b39895",
   "locks": {
     "package_lock_sha256": "7ee2bbf928f98846905dec41c0ae18fbbbefba71efd437228b038c6da1f43cf6",
     "python_lock_sha256": "b675e082cad676073102c6d9211a463b397a89399e4bfe0431bc7d5d981c4960"
@@ -21,6 +21,6 @@
   },
   "sbom": "state/provenance/npm-sbom.cdx.json",
   "schema_version": 1,
-  "source_commit": "2161c5b5759fbdb39efad2428cb2b3c427b9f7b2",
+  "source_commit": "bca1ab84e16caa9c0081e1bb7572a09d2731ade6",
   "zero_credit_runtime": true
 }
