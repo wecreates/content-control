@@ -73,12 +73,34 @@ export class PostgresSocialStore {
   }
   async close() {this.closed = true; await this.serial.catch(() => {}); await this.pool.end();}
 }
+// pg 8.23.1 prefers PLUS when enabled but otherwise falls back to unbound SCRAM.
+// For a required binding reject other methods before sending credentials.
+class BoundClient extends pg.Client {
+  refuse() { this.connection.stream.destroy(Error('CHANNEL_BINDING_REQUIRED')); }
+  _handleAuthMD5Password() { this.refuse(); }
+  _handleAuthCleartextPassword() { this.refuse(); }
+  _handleAuthSASL(msg) {
+    if (!this.connection.stream.authorized || !msg.mechanisms.includes('SCRAM-SHA-256-PLUS')) return this.refuse();
+    super._handleAuthSASL({mechanisms:['SCRAM-SHA-256-PLUS']});
+  }
+  _handleAuthSASLFinal(msg) {
+    if (this.saslSession?.mechanism !== 'SCRAM-SHA-256-PLUS') return this.refuse();
+    super._handleAuthSASLFinal(msg);
+    this.bound = this.saslSession === null;
+  }
+  _handleReadyForQuery(msg) {
+    if (!this.bound) return this.refuse();
+    super._handleReadyForQuery(msg);
+  }
+}
 export function postgresPoolOptions(connectionString) {
   let url;
   try {url = new URL(connectionString);} catch {throw Error('PRIVATE_STORE_CONFIGURATION_REQUIRED');}
   // Parse fields explicitly so connection-string SSL flags cannot disable certificate verification.
-  if (!['postgres:', 'postgresql:'].includes(url.protocol) || !url.hostname || !url.username || !url.password || url.pathname.length < 2 || url.hash || [...url.searchParams.keys()].some(k => k !== 'sslmode') || url.searchParams.has('sslmode') && !['require', 'verify-full'].includes(url.searchParams.get('sslmode'))) throw Error('PRIVATE_STORE_CONFIGURATION_REQUIRED');
-  return {host: url.hostname, port: Number(url.port || 5432), user: decodeURIComponent(url.username), password: decodeURIComponent(url.password), database: decodeURIComponent(url.pathname.slice(1)), ssl: {rejectUnauthorized: true}, max: 2, connectionTimeoutMillis: 10000, query_timeout: 20000, idleTimeoutMillis: 10000, application_name: 'cyzor-social-read-only'};
+  if (!['postgres:', 'postgresql:'].includes(url.protocol) || !url.hostname || !url.username || !url.password || url.pathname.length < 2 || url.hash || [...url.searchParams.keys()].some(k => !['sslmode','channel_binding'].includes(k) || url.searchParams.getAll(k).length !== 1) || url.searchParams.has('sslmode') && !['require', 'verify-full'].includes(url.searchParams.get('sslmode'))) throw Error('PRIVATE_STORE_CONFIGURATION_REQUIRED');
+  const binding = url.searchParams.get('channel_binding');
+  if (binding !== null && binding !== 'require') throw Error('PRIVATE_STORE_CONFIGURATION_REQUIRED');
+  return {...(binding ? {Client:BoundClient,enableChannelBinding:true} : {}),host: url.hostname, port: Number(url.port || 5432), user: decodeURIComponent(url.username), password: decodeURIComponent(url.password), database: decodeURIComponent(url.pathname.slice(1)), ssl: {rejectUnauthorized: true}, max: 2, connectionTimeoutMillis: 10000, query_timeout: 20000, idleTimeoutMillis: 10000, application_name: 'cyzor-social-read-only'};
 }
 export function createPostgresStore(env) {
   const pool = new pg.Pool(postgresPoolOptions(env.SOCIAL_DATABASE_URL));

@@ -68,3 +68,23 @@ test('transaction preserves fixed application errors and rolls back without upda
  await assert.rejects(store.update(()=>{throw Error('IDEMPOTENCY_CONFLICT');}),/^Error: IDEMPOTENCY_CONFLICT$/);
  assert.ok(commands.includes('ROLLBACK'));assert.ok(!commands.some(sql=>sql.startsWith('UPDATE')));assert.ok(!commands.includes('COMMIT'));
 });
+
+test('required channel binding refuses fallback and ambiguous connection options',()=>{
+ const uri='postgres://owner:password@db.example.test/vault?sslmode=require&channel_binding=require';
+ const opts=postgresPoolOptions(uri);
+ assert.equal(opts.enableChannelBinding,true);
+ assert.equal(opts.ssl.rejectUnauthorized,true);
+ const pool=new pg.Pool(opts);
+ const client=new pool.Client(opts);
+ assert.equal(client.enableChannelBinding,true);
+ const denied=[];
+ client.connection.stream={authorized:true,destroy:e=>denied.push(e.message)};
+ client._handleAuthSASL({mechanisms:['SCRAM-SHA-256']});
+ client._handleAuthCleartextPassword();
+ client._handleAuthMD5Password();
+ client._handleReadyForQuery({});
+ assert.deepEqual(denied,Array(4).fill('CHANNEL_BINDING_REQUIRED'));
+ for(const u of [uri+'&sslmode=disable',uri+'&channel_binding=require',uri.replace('binding=require','binding=prefer')])
+   assert.throws(()=>postgresPoolOptions(u),/CONFIGURATION/);
+ return pool.end();
+});
