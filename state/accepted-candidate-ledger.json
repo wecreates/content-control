@@ -115,11 +115,11 @@
       "accepted": true,
       "candidate_sha256": "be71199000e09ab67267dcc7d5fcbaf934727fe83b083c2f74e965298af92bc3",
       "git_blob_sha1": "ac48fd9e3732bbe4a52c13d34bb511785ef3c562",
-      "health_sha256": "33b1f713cd604169d6ff08d8a13f3a1da4e27750930a8751ea37875a4b250786",
+      "health_sha256": "001e03db4bd060c344770e46ea10aedb89c62b86a7bc04f4011961cf2a369231",
       "media_path": "public-review/episode1-v10-free.mp4",
       "publication_enabled": false,
-      "qa_receipt_sha256": "43ad391b15e6679326bbf18cb9294f701510763b659198769b727f56a35042cd",
-      "repository_commit": "fc32e6d4f093378675391fad2d9d7fa51ec3c31d"
+      "qa_receipt_sha256": "267c82b9211ef8be954532bbafd05e842d557b3828233255ec2fb3079c2b4cd1",
+      "repository_commit": "9e9e16b3c4c066781586ba34c069d4160c3b2116"
     }
   ],
   "max_entries": 20,
