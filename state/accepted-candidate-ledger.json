@@ -118,8 +118,8 @@
       "health_sha256": "001e03db4bd060c344770e46ea10aedb89c62b86a7bc04f4011961cf2a369231",
       "media_path": "public-review/episode1-v10-free.mp4",
       "publication_enabled": false,
-      "qa_receipt_sha256": "267c82b9211ef8be954532bbafd05e842d557b3828233255ec2fb3079c2b4cd1",
-      "repository_commit": "9e9e16b3c4c066781586ba34c069d4160c3b2116"
+      "qa_receipt_sha256": "429e0a3ed875fc4484f80049f243f4300f3973d748215ad10da20b7156bf8925",
+      "repository_commit": "dffdd9d92769a6d6a1bbeb4e09d93f0cf5872d26"
     }
   ],
   "max_entries": 20,
